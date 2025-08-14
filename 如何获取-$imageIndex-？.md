@@ -1,3 +1,5 @@
+ImageIndex，即 Windows 映像索引，用来索引 Windows 版本，不同映像中 Windows 版本和索引可能不同。 <br>
+获取 ImageIndex 步骤：
 1. 双击挂载并打开 iso 镜像，进入 sources 目录内
 3. 找到 install.wim/install.esd，右键复制文件地址
 5. 以管理员身份打开 PowerShell，运行命令：Get-WindowsImage -ImagePath <刚刚复制的文件地址>，运行成功会输出类似以下结果：
@@ -36,3 +38,4 @@ ImageSize        : 19,684,277,355 bytes
 
 PS C:\Users\Wyz5500>
 ```
+然后把要安装的 Windows 版本对应的索引填写到脚本中 $imageIndex 处即可
